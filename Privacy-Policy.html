@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy · Nuit AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --yellow: #F4D125;
+      --yellow-soft: rgba(244, 209, 37, 0.12);
+      --yellow-warm: rgba(244, 209, 37, 0.06);
+      --bg: #fdfcf7;
+      --bg2: #f9f6ec;
+      --bg3: #f3eedc;
+      --border: rgba(180, 155, 60, 0.18);
+      --border-soft: rgba(180, 155, 60, 0.10);
+      --text: #3a3420;
+      --text-muted: #8a7d50;
+      --text-light: #b5a870;
+      --heading: #221e0e;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Lexend', sans-serif;
+      font-weight: 300;
+      font-size: 15.5px;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 800px 500px at 10% 0%, rgba(244,209,37,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 600px 400px at 90% 100%, rgba(244,209,37,0.06) 0%, transparent 60%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 64px 36px 100px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 52px;
+    }
+
+    .logo-dot {
+      width: 32px;
+      height: 32px;
+      background: var(--yellow);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .logo-name {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--heading);
+    }
+
+    .logo-sep { color: var(--text-light); margin: 0 2px; }
+
+    .logo-sub {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--text-muted);
+    }
+
+    header {
+      margin-bottom: 48px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--yellow-soft);
+      border: 1px solid rgba(180,155,60,0.25);
+      color: #7a6510;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 5px 13px;
+      border-radius: 100px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(30px, 5.5vw, 44px);
+      font-weight: 600;
+      color: var(--heading);
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    .toc {
+      background: var(--bg2);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 22px 26px;
+      margin-bottom: 52px;
+    }
+
+    .toc-title {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-light);
+      margin-bottom: 12px;
+    }
+
+    .toc-list { list-style: none; display: flex; flex-direction: column; gap: 3px; }
+
+    .toc-list a {
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 400;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 4px 0;
+      transition: color 0.15s;
+    }
+
+    .toc-list a:hover { color: var(--heading); }
+    .toc-num { font-size: 11px; color: var(--text-light); min-width: 20px; }
+
+    section {
+      margin-bottom: 48px;
+      animation: fadeUp 0.45s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    section:nth-child(1)  { animation-delay: 0.04s; }
+    section:nth-child(2)  { animation-delay: 0.08s; }
+    section:nth-child(3)  { animation-delay: 0.12s; }
+    section:nth-child(4)  { animation-delay: 0.16s; }
+    section:nth-child(5)  { animation-delay: 0.20s; }
+    section:nth-child(6)  { animation-delay: 0.24s; }
+    section:nth-child(7)  { animation-delay: 0.28s; }
+    section:nth-child(8)  { animation-delay: 0.32s; }
+    section:nth-child(9)  { animation-delay: 0.36s; }
+    section:nth-child(10) { animation-delay: 0.40s; }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .section-num {
+      width: 28px;
+      height: 28px;
+      background: var(--yellow);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 600;
+      color: #3a2e00;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--heading);
+      letter-spacing: -0.02em;
+    }
+
+    p { margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    .data-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    .data-list li {
+      background: var(--bg2);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 14px 18px;
+      display: grid;
+      grid-template-columns: 148px 1fr;
+      gap: 14px;
+      font-size: 14px;
+      line-height: 1.65;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .data-list li:hover { border-color: rgba(180,155,60,0.28); background: var(--bg3); }
+
+    .dl-key { font-weight: 500; font-size: 13px; color: var(--heading); padding-top: 1px; }
+    .dl-val { color: var(--text); }
+
+    .service-cards { display: flex; flex-direction: column; gap: 10px; margin: 16px 0; }
+
+    .service-card {
+      background: var(--bg2);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 18px 20px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .service-card:hover { border-color: rgba(180,155,60,0.3); background: var(--bg3); }
+
+    .sc-top { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 7px; }
+    .sc-name { font-size: 14px; font-weight: 500; color: var(--heading); }
+    .sc-provider { font-size: 12px; color: var(--text-light); }
+
+    .sc-desc { font-size: 13.5px; color: var(--text); line-height: 1.65; margin-bottom: 9px; }
+
+    .sc-link {
+      font-size: 12px;
+      color: #7a6510;
+      text-decoration: none;
+      opacity: 0.8;
+      transition: opacity 0.15s;
+    }
+
+    .sc-link:hover { opacity: 1; text-decoration: underline; }
+
+    .no-sell {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--yellow-soft);
+      border: 1px solid rgba(180,155,60,0.22);
+      color: #7a6510;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    .no-sell::before { content: '✦'; font-size: 10px; }
+
+    .rights-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    .right-item {
+      background: var(--bg2);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 14px 16px;
+      transition: border-color 0.15s;
+    }
+
+    .right-item:hover { border-color: rgba(180,155,60,0.28); }
+
+    .right-title { font-size: 13px; font-weight: 500; color: var(--heading); margin-bottom: 4px; }
+    .right-desc { font-size: 12.5px; color: var(--text-muted); line-height: 1.6; }
+
+    .callout {
+      background: var(--yellow-soft);
+      border: 1px solid rgba(180,155,60,0.22);
+      border-radius: 10px;
+      padding: 16px 20px;
+      font-size: 14px;
+      color: #5a4c10;
+      line-height: 1.7;
+      margin: 14px 0;
+    }
+
+    .step-path {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg2);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 13.5px;
+      color: var(--text);
+      margin: 12px 0;
+      width: fit-content;
+    }
+
+    .step-arrow { color: var(--text-light); font-size: 12px; }
+    .step-item { font-weight: 500; color: var(--heading); }
+
+    .contact-block {
+      background: var(--bg2);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-top: 14px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: stretch;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 14px;
+    }
+
+    .contact-row:last-child { border-bottom: none; }
+
+    .contact-key {
+      min-width: 110px;
+      padding: 14px 18px;
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-light);
+      background: var(--bg3);
+      border-right: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+    }
+
+    .contact-val { padding: 14px 18px; color: var(--text); display: flex; align-items: center; }
+
+    .contact-val a { color: #7a6510; text-decoration: none; }
+    .contact-val a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .footer-left { font-size: 12px; color: var(--text-light); }
+
+    .footer-right { display: flex; align-items: center; gap: 6px; }
+
+    .footer-dot { width: 18px; height: 18px; background: var(--yellow); border-radius: 50%; }
+
+    .footer-name { font-size: 12px; font-weight: 500; color: var(--text-muted); }
+
+    @media (max-width: 580px) {
+      .wrap { padding: 40px 20px 72px; }
+      .data-list li { grid-template-columns: 1fr; gap: 4px; }
+      .rights-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="logo-dot">🌙</div>
+    <span class="logo-name">Nuit AI</span>
+    <span class="logo-sep">·</span>
+    <span class="logo-sub">Pixi DIY Studio Limited</span>
+  </div>
+
+  <header>
+    <div class="pill">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Last Updated: March 20, 2026</p>
+  </header>
+
+  <div class="toc">
+    <div class="toc-title">Contents</div>
+    <ul class="toc-list">
+      <li><a href="#s1"><span class="toc-num">01</span>Information We Collect</a></li>
+      <li><a href="#s2"><span class="toc-num">02</span>How We Use Your Information</a></li>
+      <li><a href="#s3"><span class="toc-num">03</span>Third-Party Services and Data Sharing</a></li>
+      <li><a href="#s4"><span class="toc-num">04</span>Data Storage and Retention</a></li>
+      <li><a href="#s5"><span class="toc-num">05</span>Account Deletion</a></li>
+      <li><a href="#s6"><span class="toc-num">06</span>Health Data Disclaimer</a></li>
+      <li><a href="#s7"><span class="toc-num">07</span>Your Rights</a></li>
+      <li><a href="#s8"><span class="toc-num">08</span>Children's Privacy</a></li>
+      <li><a href="#s9"><span class="toc-num">09</span>Changes to This Policy</a></li>
+      <li><a href="#s10"><span class="toc-num">10</span>Contact Us</a></li>
+    </ul>
+  </div>
+
+  <section>
+    <p>Pixi DIY Studio Limited ("we," "us," or "our") respects your privacy. This Privacy Policy explains how we collect, use, disclose, and protect your information when you use the Nuit AI mobile application ("App").</p>
+  </section>
+
+  <section id="s1">
+    <div class="section-header">
+      <div class="section-num">01</div>
+      <h2>Information We Collect</h2>
+    </div>
+    <ul class="data-list">
+      <li><span class="dl-key">Account Information</span><span class="dl-val">Email and password, if you create an account.</span></li>
+      <li><span class="dl-key">Health & Fitness Data</span><span class="dl-val">Age, height, weight, and goals — voluntarily provided for personalization. Treated as sensitive personal data, used solely to deliver personalized features within the App.</span></li>
+      <li><span class="dl-key">User Content</span><span class="dl-val">Meal photos taken via camera or uploaded from your photo library.</span></li>
+      <li><span class="dl-key">Usage & Device Data</span><span class="dl-val">App interactions, crash reports, and device identifiers — used for functionality and improvement purposes.</span></li>
+    </ul>
+  </section>
+
+  <section id="s2">
+    <div class="section-header">
+      <div class="section-num">02</div>
+      <h2>How We Use Your Information</h2>
+    </div>
+    <ul class="data-list">
+      <li><span class="dl-key">Personalization</span><span class="dl-val">Generate personalized nutrition insights and plans.</span></li>
+      <li><span class="dl-key">Improvement</span><span class="dl-val">Improve the App, debug issues, and analyze usage (anonymized where possible).</span></li>
+    </ul>
+  </section>
+
+  <section id="s3">
+    <div class="section-header">
+      <div class="section-num">03</div>
+      <h2>Third-Party Services and Data Sharing</h2>
+    </div>
+    <div class="no-sell">We do not sell your personal data</div>
+    <p>We use the following third-party services:</p>
+    <div class="service-cards">
+      <div class="service-card">
+        <div class="sc-top"><span class="sc-name">Google Gemini API</span><span class="sc-provider">Google LLC</span></div>
+        <p class="sc-desc">Powers the in-app chat assistant and food search. User text input is sent to Google's US-based servers for processing.</p>
+        <a class="sc-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy ↗</a>
+      </div>
+      <div class="service-card">
+        <div class="sc-top"><span class="sc-name">Qwen API</span><span class="sc-provider">Alibaba Cloud — US Region</span></div>
+        <p class="sc-desc">Powers nutrition analysis. Meal photos and anonymized profile data (age, gender, height, weight, workout frequency, and goals) are sent to Alibaba Cloud's US-based servers. Data is not retained beyond the current session.</p>
+        <a class="sc-link" href="https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-privacy-policy" target="_blank">alibabacloud.com · Privacy Policy ↗</a>
+      </div>
+      <div class="service-card">
+        <div class="sc-top"><span class="sc-name">RevenueCat</span></div>
+        <p class="sc-desc">Manages in-app purchases. RevenueCat processes purchase-related data per their privacy policy.</p>
+        <a class="sc-link" href="https://www.revenuecat.com/privacy" target="_blank">revenuecat.com/privacy ↗</a>
+      </div>
+      <div class="service-card">
+        <div class="sc-top"><span class="sc-name">Google Analytics for Firebase & Firebase Crashlytics</span><span class="sc-provider">Google LLC</span></div>
+        <p class="sc-desc">Usage analytics, performance monitoring, and crash reporting (anonymized data).</p>
+        <a class="sc-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy ↗</a>
+      </div>
+      <div class="service-card">
+        <div class="sc-top"><span class="sc-name">Google Play Services</span><span class="sc-provider">Google LLC</span></div>
+        <p class="sc-desc">Device functionality on applicable Android versions.</p>
+      </div>
+    </div>
+    <p style="font-size:13px;color:var(--text-muted);margin-top:12px">All third-party services are contractually required to protect your data to at least the same standard described in this Policy.</p>
+  </section>
+
+  <section id="s4">
+    <div class="section-header">
+      <div class="section-num">04</div>
+      <h2>Data Storage and Retention</h2>
+    </div>
+    <p>Your data is stored on servers located in the US and Asia. We retain data only as long as necessary to provide the App's services or as required by applicable law.</p>
+  </section>
+
+  <section id="s5">
+    <div class="section-header">
+      <div class="section-num">05</div>
+      <h2>Account Deletion</h2>
+    </div>
+    <p>You can delete your account and all associated personal data at any time. Deletion is permanent and irreversible.</p>
+    <div class="step-path">
+      <span class="step-item">Settings</span>
+      <span class="step-arrow">→</span>
+      <span class="step-item">Delete Account</span>
+    </div>
+    <p>Upon your request, we will process the deletion within a reasonable timeframe.</p>
+  </section>
+
+  <section id="s6">
+    <div class="section-header">
+      <div class="section-num">06</div>
+      <h2>Health Data Disclaimer</h2>
+    </div>
+    <div class="callout">
+      All nutrition recommendations provided by the App are general and informational only and do not constitute medical advice. Please see our Terms of Use for the full health disclaimer.
+    </div>
+  </section>
+
+  <section id="s7">
+    <div class="section-header">
+      <div class="section-num">07</div>
+      <h2>Your Rights</h2>
+    </div>
+    <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+    <div class="rights-grid">
+      <div class="right-item">
+        <div class="right-title">Access & Correction</div>
+        <div class="right-desc">Request a copy of or corrections to your data.</div>
+      </div>
+      <div class="right-item">
+        <div class="right-title">Deletion</div>
+        <div class="right-desc">Request deletion of your personal data.</div>
+      </div>
+      <div class="right-item">
+        <div class="right-title">Data Portability</div>
+        <div class="right-desc">Receive your data in a structured, machine-readable format.</div>
+      </div>
+      <div class="right-item">
+        <div class="right-title">Objection / Restriction</div>
+        <div class="right-desc">Object to or restrict certain processing activities.</div>
+      </div>
+    </div>
+    <p style="margin-top:14px;font-size:14px">These rights apply under applicable laws including GDPR (EU/EEA users) and CCPA (California residents). To exercise any of these rights, contact us at <a href="mailto:nuitaicontact@gmail.com" style="color:#7a6510;text-decoration:none">nuitaicontact@gmail.com</a>. We respond in accordance with applicable legal timeframes.</p>
+  </section>
+
+  <section id="s8">
+    <div class="section-header">
+      <div class="section-num">08</div>
+      <h2>Children's Privacy</h2>
+    </div>
+    <p>The App is rated 16+ (or 15+ in select regions) and is not intended for users below the minimum age rating. We do not knowingly collect personal data from children under the applicable minimum age.</p>
+  </section>
+
+  <section id="s9">
+    <div class="section-header">
+      <div class="section-num">09</div>
+      <h2>Changes to This Policy</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time. The updated Policy will be posted on this page with a revised "Last Updated" date. Continued use of the App after changes take effect constitutes your acceptance of the updated Policy.</p>
+  </section>
+
+  <section id="s10">
+    <div class="section-header">
+      <div class="section-num">10</div>
+      <h2>Contact Us</h2>
+    </div>
+    <div class="contact-block">
+      <div class="contact-row">
+        <span class="contact-key">Company</span>
+        <span class="contact-val">Pixi DIY Studio Limited</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-key">Location</span>
+        <span class="contact-val">Hong Kong</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-key">Email</span>
+        <span class="contact-val"><a href="mailto:nuitaicontact@gmail.com">nuitaicontact@gmail.com</a></span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="footer-left">© 2026 Pixi DIY Studio Limited. All rights reserved.</span>
+    <div class="footer-right">
+      <div class="footer-dot"></div>
+      <span class="footer-name">Nuit AI</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
